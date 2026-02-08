@@ -1,0 +1,23 @@
+{
+    "name": "ai-assistant-monorepo",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Enterprise AI Document Assistant - Turborepo Monorepo",
+    "workspaces": [
+        "apps/*"
+    ],
+    "scripts": {
+        "dev": "turbo run dev",
+        "build": "turbo run build",
+        "lint": "turbo run lint",
+        "clean": "turbo run clean",
+        "db:migrate": "turbo run db:migrate",
+        "db:seed": "turbo run db:seed"
+    },
+    "devDependencies": {
+        "turbo": "^1.11.2"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}

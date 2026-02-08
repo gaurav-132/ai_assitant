@@ -1,0 +1,46 @@
+{
+    "name": "@ai-assistant/backend",
+    "version": "1.0.0",
+    "description": "Enterprise AI Document Assistant - Backend API",
+    "main": "src/server.js",
+    "type": "module",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "nodemon src/server.js",
+        "build": "echo 'No build needed for Node.js'",
+        "lint": "echo 'Linting backend...'",
+        "clean": "rm -rf node_modules .turbo",
+        "db:migrate": "knex migrate:latest --knexfile knexfile.js",
+        "db:migrate:make": "knex migrate:make --knexfile knexfile.js",
+        "db:migrate:rollback": "knex migrate:rollback --knexfile knexfile.js",
+        "db:migrate:status": "knex migrate:status --knexfile knexfile.js",
+        "db:seed": "knex seed:run --knexfile knexfile.js",
+        "db:seed:make": "knex seed:make --knexfile knexfile.js"
+    },
+    "dependencies": {
+        "@qdrant/js-client-rest": "^1.7.0",
+        "@xenova/transformers": "^2.9.0",
+        "bull": "^4.12.0",
+        "connect-pg-simple": "^9.0.1",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "express-rate-limit": "^7.1.5",
+        "express-session": "^1.17.3",
+        "googleapis": "^128.0.0",
+        "helmet": "^7.1.0",
+        "jsonwebtoken": "^9.0.3",
+        "knex": "^3.1.0",
+        "node-cache": "^5.1.2",
+        "passport": "^0.7.0",
+        "passport-google-oauth20": "^2.0.0",
+        "passport-jwt": "^4.0.1",
+        "pdf-parse": "^1.1.1",
+        "pg": "^8.11.3",
+        "uuid": "^9.0.1",
+        "winston": "^3.11.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    }
+}
